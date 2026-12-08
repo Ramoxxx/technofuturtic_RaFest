@@ -3,21 +3,67 @@
     flex-direction: column;
     min-height: 100vh;
 
-    main {
-        flex: 1;
-        padding: 2rem;
+    header {
+        position: relative;
+        overflow: hidden;
+        padding: 2rem 1rem 1.5rem;
+        border-bottom: 5px solid #d7ff32;
+        background:
+            linear-gradient(115deg, transparent 0 17%, rgb(216 18 55 / 68%) 17% 19%, transparent 19%),
+            repeating-linear-gradient(-8deg, #242222 0 9px, #1a1919 9px 18px);
+        box-shadow: 0 8px 0 #090909;
     }
 
-    h1
-    {
-        margin-top:40px;
+    main {
+        flex: 1;
+        width: min(100%, 1200px);
+        margin: 0 auto;
+        padding: clamp(2rem, 6vw, 4.5rem) 1.25rem;
+    }
+
+    h1 {
+        display: inline-block;
+        margin: 0;
+        color: #f3eddf;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-size: clamp(3rem, 11vw, 7.5rem);
+        font-style: italic;
+        font-weight: 900;
+        letter-spacing: -0.07em;
+        line-height: 0.9;
+        text-transform: uppercase;
+        text-shadow: 5px 5px 0 #d81237, 9px 9px 0 #090909;
         cursor: pointer;
+        transform: rotate(-2deg);
+        transition: color 160ms ease, transform 160ms ease;
+    }
+
+    h1:hover {
+        color: #d7ff32;
+        transform: rotate(1deg) scale(1.03);
+    }
+
+    .event-date {
+        width: fit-content;
+        margin: 1.25rem auto 0;
+        padding: 0.4rem 1rem;
+        color: #101010;
+        background: #d7ff32;
+        font-family: "Courier New", monospace;
+        font-size: 0.9rem;
+        font-weight: 900;
+        letter-spacing: 0.18em;
+        transform: rotate(1deg);
     }
 
     footer {
-        text-align: center;
         padding: 1rem;
-        background-color: #420000;
-        color: lightgray;
+        border-top: 1px solid #d81237;
+        color: #c9c1b2;
+        background: #090909;
+        font-family: "Courier New", monospace;
+        font-size: 0.75rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
     }
 }

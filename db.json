@@ -10,9 +10,17 @@
         },
         {
             "id": 2,
+            "name": "Tool",
+            "country_code": "US",
+            "time": "21h00",
+            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjf1oooS4jle-EAw1VnfPABt0UDxX3XrfuQFLYXjQ-ufC633fBwWfKXD4&s=10",
+            "description": "Tool est un groupe de metal progressif américain, originaire de Los Angeles, en Californie formé en 1990[3] par le chanteur Maynard James Keenan, le guitariste Adam Jones, le batteur Danny Carey et le bassiste Paul D'Amour. Ce dernier quitte le groupe en 1995 pour être remplacé par Justin Chancellor du groupe britannique Peach peu de temps avant l'enregistrement de leur deuxième album, Ænima.\n\nCe groupe emprunte au heavy metal sa puissance, au rock progressif sa charge d'émotions et au rock psychédélique la capacité de créer une atmosphère pleine et envoûtante. Ils publient leur premier album studio, Undertow en 1993 suivi en 1996 d'un deuxième album, intitulé Ænima, qui fera connaitre le groupe dans la scène du metal alternatif. Ils se popularisent encore plus avec la sortie de Lateralus en 2001 et de 10,000 Days en 2006. Un cinquième album studio, intitulé Fear Inoculum, sort le 30 août 2019, treize ans après le précédent."
+        },
+        {
+            "id": 3,
             "name": "Angine De Poitrine",
             "country_code": "CA",
-            "time": "21h30",
+            "time": "19h30",
             "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGMlsEWrj-q1CbmaXZ2lZsJ04klW1_3VTxLEEgtuaB2KntPDHLoiZal_Q&s=10",
             "description": "Angine de Poitrine est un duo de rock expérimental québécois originaire de Saguenay.\n\nLeur style musical, qu’ils ont baptisé « mantra-rock dada pythago-cubiste », repose à la fois sur le jeu du guitariste Khn, qui joue sur un instrument double-manche (guitare et basse) microtonal, c'est-à-dire fretté au quart de ton, et qui construit sa musique à travers une superposition de boucles réalisées en temps réel, et sur celui du batteur Klek qui assure un accompagnement caractérisé par des changements fréquents de mesure et des signatures rythmiques différentes. La popularité du groupe décolle sur la scène internationale en mars 2026, notamment grâce à la vidéo de leur prestation aux Trans musicales de Rennes, diffusée sur YouTube par la radio KEXP, et qui a été vue plus de 20 millions de fois.\n\nKhn et Klek se présentent déguisés sous des costumes à pois blanc et noir ainsi que de grands masques, à l'origine en papier mâché. Ils incluent donc aussi le visuel dans leur projet artistique et déclarent vouloir protéger leur anonymat grâce à celui-ci.\n\nLe groupe remporte le Prix Polaris 2026 pour son album Vol.II et le prix Polaris de la meilleure chanson canadienne de l'année pour Fabienk."
         }
