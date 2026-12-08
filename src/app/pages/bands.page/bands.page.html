@@ -1,0 +1,17 @@
+<h2>Lineup</h2>
+@if (_bands.isLoading()) {
+    <div class="msg">Loading bands...</div>
+} @else if (_bands.error()) {
+    <div class="msg error">
+        <div>Failed to load bands.</div>
+        <button (click)="_bands.reload()">Try again</button>
+    </div>
+} @else {
+    <ul id="bands">
+        @for(band of _bands.value(); track band.id) {
+            <li class="band">
+                <app-band-card [band]="band"></app-band-card>
+            </li>
+        }
+    </ul>
+}

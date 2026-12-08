@@ -1,0 +1,14 @@
+@if (band.isLoading()) {
+    <p>Loading...</p>
+} @else if (band.error()) {
+    <p class="error-message">Error while loading product</p>
+    <p class="error-message">{{ band.error()?.message }}</p>
+} @else if (band.hasValue()) {
+    <h2>{{ band.value().name }}</h2>
+    <div class="band-image">
+        <img alt="{{ band.value().name }}" [src]="band.value().imageUrl" />
+    </div>
+    <div class="band-description">
+        {{ band.value().description }}
+    </div>
+}

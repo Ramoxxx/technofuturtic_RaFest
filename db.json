@@ -1,0 +1,20 @@
+{
+    "bands": [
+        {
+            "id": 1,
+            "name": "Aerosmith",
+            "country_code": "US",
+            "time": "23h00",
+            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNEB8B31jmgXZbMwtodIEV44_dkiXVTvETNR60_AIlq4Zz4HfGJ2cK4J1j&s=10",
+            "description": "Aerosmith est un groupe de rock américain originaire de Boston dans le Massachusetts.\n\nFormé en 1970, ses membres sont parfois appelés « Les Bad Boys de Boston »[7]. Son style hard rock[1],[2], typique des années 1970, enraciné dans le blues, en est venu à également intégrer des éléments de pop[8], de metal[1] et de rhythm and blues[9], et a inspiré de nombreux artistes de rock et de metal ultérieurs[10].\n\nLes membres du groupe ont placé 21 hits au Top 40 dans le Billboard Hot 100, et 9 hits no 1 à la Billboard Mainstream Rock List. Ils ont également remporté 4 Grammy Awards et 10 MTV Video Music Awards (catégorie dans laquelle ils arrivent premiers). Ils ont été intronisés au Rock and Roll Hall of Fame en 2001 et ont été classés 57e parmi les 100 plus grands artistes de tous les temps du magazine Rolling Stone en 2005.\n\nAerosmith est l'un des groupes de rock qui a connu le plus de succès, avec 150 millions d'albums vendus dans le monde, dont 67 millions aux États-Unis."
+        },
+        {
+            "id": 2,
+            "name": "Angine De Poitrine",
+            "country_code": "CA",
+            "time": "21h30",
+            "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGMlsEWrj-q1CbmaXZ2lZsJ04klW1_3VTxLEEgtuaB2KntPDHLoiZal_Q&s=10",
+            "description": "Angine de Poitrine est un duo de rock expérimental québécois originaire de Saguenay.\n\nLeur style musical, qu’ils ont baptisé « mantra-rock dada pythago-cubiste », repose à la fois sur le jeu du guitariste Khn, qui joue sur un instrument double-manche (guitare et basse) microtonal, c'est-à-dire fretté au quart de ton, et qui construit sa musique à travers une superposition de boucles réalisées en temps réel, et sur celui du batteur Klek qui assure un accompagnement caractérisé par des changements fréquents de mesure et des signatures rythmiques différentes. La popularité du groupe décolle sur la scène internationale en mars 2026, notamment grâce à la vidéo de leur prestation aux Trans musicales de Rennes, diffusée sur YouTube par la radio KEXP, et qui a été vue plus de 20 millions de fois.\n\nKhn et Klek se présentent déguisés sous des costumes à pois blanc et noir ainsi que de grands masques, à l'origine en papier mâché. Ils incluent donc aussi le visuel dans leur projet artistique et déclarent vouloir protéger leur anonymat grâce à celui-ci.\n\nLe groupe remporte le Prix Polaris 2026 pour son album Vol.II et le prix Polaris de la meilleure chanson canadienne de l'année pour Fabienk."
+        }
+    ]
+}

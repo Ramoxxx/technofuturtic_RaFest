@@ -1,0 +1,22 @@
+#bands {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+
+    list-style: none;
+
+    li {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+        box-sizing: border-box;
+    }
+}

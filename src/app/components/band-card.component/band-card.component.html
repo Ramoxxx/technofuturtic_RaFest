@@ -1,0 +1,7 @@
+<div class="band-card" [routerLink]="'/band/' + band().id">
+    <div class="band-time">{{ band().time }}</div>
+    <div class="band-image">
+        <img alt="{{ band().name }}" [src]="band().imageUrl" />
+    </div>
+    <div class="band-name">{{ band().name }} ({{ band().country_code }})</div>
+</div>

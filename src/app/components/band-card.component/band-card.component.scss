@@ -1,0 +1,35 @@
+:host {
+    display:flex;
+    width:200px;
+    background: darkred;
+    border: 2px solid darkred;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+:host:hover
+{
+    background:white;
+    border-color:white;
+    color:darkred;
+}
+.band-name,
+.band-time {
+    padding:5px 2px;
+}
+.band-name {
+    font-size: 1rem;
+    font-weight: bold;
+}
+.band-image img
+{
+    border-top:1px solid darkred;
+    border-bottom:1px solid darkred;
+    display: block;
+    width: 100%;
+    transition: opacity 0.3s;
+}
+.band-image img:hover
+{
+    opacity: 0.8;
+}
